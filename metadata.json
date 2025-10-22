@@ -1,0 +1,5 @@
+{
+  "name": "Thumbnail by Khánh Toàn",
+  "description": "An AI-powered application to generate YouTube/Reels thumbnails. Users provide a personal photo, a reference thumbnail, a title, and format preferences to create a custom thumbnail.",
+  "requestFramePermissions": []
+}
